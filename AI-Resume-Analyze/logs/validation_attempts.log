@@ -1,0 +1,78 @@
+2026-12-22 13:09:34,137 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 13:09:34,138 | INFO | Retrying request in 0.391757 seconds (retry 1 of 2)
+2026-12-22 13:09:35,042 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 13:09:35,043 | INFO | Retrying request in 0.867364 seconds (retry 2 of 2)
+2026-12-22 13:09:36,493 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 13:09:36,499 | ERROR | Attempt 1 | API OR PROCESSING ERROR | Token usage unavailable or incomplete
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\week 4 day 4\AI-Resume-Analyze\validation_retry.py", line 117, in validate_resume
+    response = client.chat.completions.create(
+        model=MODEL_NAME,
+    ...<4 lines>...
+        messages=messages
+    )
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\_utils\_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1644, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\_base_client.py", line 1875, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\_base_client.py", line 1504, in request
+    result, response = self._request_with_retries(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        cast_to, options, stream=stream, stream_cls=stream_cls, observation=observation
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\_base_client.py", line 1634, in _request_with_retries
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-12-22 13:09:36,524 | WARNING | Resume rejected before API call | Reason: Empty resume | Tokens: 0
+2026-12-22 13:12:53,472 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 13:12:53,474 | INFO | Retrying request in 0.391037 seconds (retry 1 of 2)
+2026-12-22 13:12:54,221 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 13:12:54,222 | INFO | Retrying request in 0.978096 seconds (retry 2 of 2)
+2026-12-22 13:12:55,552 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 13:12:55,553 | ERROR | Attempt 1 | API OR PROCESSING ERROR | Token usage unavailable or incomplete
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\week 4 day 4\AI-Resume-Analyze\validation_retry.py", line 117, in validate_resume
+    response = client.chat.completions.create(
+        model=MODEL_NAME,
+    ...<4 lines>...
+        messages=messages
+    )
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\_utils\_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1644, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\_base_client.py", line 1875, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\_base_client.py", line 1504, in request
+    result, response = self._request_with_retries(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        cast_to, options, stream=stream, stream_cls=stream_cls, observation=observation
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\openai\_base_client.py", line 1634, in _request_with_retries
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-12-22 13:12:55,595 | WARNING | Resume rejected before API call | Reason: Empty resume | Tokens: 0
