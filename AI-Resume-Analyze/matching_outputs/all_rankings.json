@@ -1,0 +1,230 @@
+{
+    "Python Developer": [
+        {
+            "candidate_name": "Arun Kumar",
+            "score": 94,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Git",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "missing_skills": [],
+            "reasoning": "Matched 6 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Priya Sharma",
+            "score": 94,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Git",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "missing_skills": [],
+            "reasoning": "Matched 6 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Rahul Das",
+            "score": 94,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Git",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "missing_skills": [],
+            "reasoning": "Matched 6 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Sneha Rao",
+            "score": 94,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Git",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "missing_skills": [],
+            "reasoning": "Matched 6 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Kiran Patel",
+            "score": 94,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Git",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "missing_skills": [],
+            "reasoning": "Matched 6 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Divya Singh",
+            "score": 94,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Git",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "missing_skills": [],
+            "reasoning": "Matched 6 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Vikram Nair",
+            "score": 94,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Git",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "missing_skills": [],
+            "reasoning": "Matched 6 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Meera Joshi",
+            "score": 94,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Git",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "missing_skills": [],
+            "reasoning": "Matched 6 skills. Experience: 2 years."
+        }
+    ],
+    "Data Analyst": [
+        {
+            "candidate_name": "Arun Kumar",
+            "score": 74,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Statistics",
+                "Data Visualization"
+            ],
+            "reasoning": "Matched 2 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Priya Sharma",
+            "score": 74,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Statistics",
+                "Data Visualization"
+            ],
+            "reasoning": "Matched 2 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Rahul Das",
+            "score": 74,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Statistics",
+                "Data Visualization"
+            ],
+            "reasoning": "Matched 2 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Sneha Rao",
+            "score": 74,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Statistics",
+                "Data Visualization"
+            ],
+            "reasoning": "Matched 2 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Kiran Patel",
+            "score": 74,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Statistics",
+                "Data Visualization"
+            ],
+            "reasoning": "Matched 2 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Divya Singh",
+            "score": 74,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Statistics",
+                "Data Visualization"
+            ],
+            "reasoning": "Matched 2 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Vikram Nair",
+            "score": 74,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Statistics",
+                "Data Visualization"
+            ],
+            "reasoning": "Matched 2 skills. Experience: 2 years."
+        },
+        {
+            "candidate_name": "Meera Joshi",
+            "score": 74,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Statistics",
+                "Data Visualization"
+            ],
+            "reasoning": "Matched 2 skills. Experience: 2 years."
+        }
+    ]
+}
