@@ -1,0 +1,20 @@
+
+RESUME
+
+Name: Kiran Patel
+Email: candidate@example.com
+
+Professional Summary:
+Experienced ML Engineer with practical project knowledge.
+
+Education:
+Bachelor's Degree in Computer Science.
+
+Technical Skills:
+Python, SQL, HTML, CSS, JavaScript, Git.
+
+Work Experience:
+Two years of professional experience.
+
+Projects:
+Developed and maintained software applications.

@@ -1,0 +1,20 @@
+
+RESUME
+
+Name: Divya Singh
+Email: candidate@example.com
+
+Professional Summary:
+Experienced Software Tester with practical project knowledge.
+
+Education:
+Bachelor's Degree in Computer Science.
+
+Technical Skills:
+Python, SQL, HTML, CSS, JavaScript, Git.
+
+Work Experience:
+Two years of professional experience.
+
+Projects:
+Developed and maintained software applications.
