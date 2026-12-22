@@ -1,0 +1,40 @@
+
+{
+  "candidate_name": "Meera Joshi",
+  "skills": [
+    {
+      "skill": "Python",
+      "evidence": "Technical Skills: Python, SQL, HTML, CSS, JavaScript, Git."
+    },
+    {
+      "skill": "SQL",
+      "evidence": "Technical Skills: Python, SQL, HTML, CSS, JavaScript, Git."
+    },
+    {
+      "skill": "HTML",
+      "evidence": "Technical Skills: Python, SQL, HTML, CSS, JavaScript, Git."
+    },
+    {
+      "skill": "CSS",
+      "evidence": "Technical Skills: Python, SQL, HTML, CSS, JavaScript, Git."
+    },
+    {
+      "skill": "JavaScript",
+      "evidence": "Technical Skills: Python, SQL, HTML, CSS, JavaScript, Git."
+    },
+    {
+      "skill": "Git",
+      "evidence": "Technical Skills: Python, SQL, HTML, CSS, JavaScript, Git."
+    }
+  ],
+  "years_of_experience": 2,
+  "education": [
+    "Bachelor's Degree in Computer Science"
+  ],
+  "strengths": [
+    "Professional summary identifies UI/UX Design experience",
+    "Practical project knowledge",
+    "Developed and maintained software applications"
+  ],
+  "gaps": []
+}

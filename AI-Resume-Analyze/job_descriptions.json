@@ -1,0 +1,54 @@
+{
+  "jobs": [
+    {
+      "job_id": "JOB01",
+      "title": "Python Developer",
+      "description": "We are looking for a Python Developer who can develop and maintain software applications.",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Git",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "preferred_skills": [
+        "Django",
+        "Flask",
+        "REST API",
+        "Database Management"
+      ],
+      "responsibilities": [
+        "Develop Python applications",
+        "Write and maintain clean code",
+        "Work with databases",
+        "Debug and test applications"
+      ]
+    },
+    {
+      "job_id": "JOB02",
+      "title": "Data Analyst",
+      "description": "We are looking for a Data Analyst to analyze datasets and generate useful business insights.",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Data Analysis",
+        "Data Visualization",
+        "Statistics"
+      ],
+      "preferred_skills": [
+        "Power BI",
+        "Tableau",
+        "Pandas",
+        "NumPy"
+      ],
+      "responsibilities": [
+        "Analyze datasets",
+        "Prepare reports",
+        "Identify trends",
+        "Create data visualizations"
+      ]
+    }
+  ]
+}
