@@ -148,3 +148,17 @@ Regularly test the system for unfair outcomes.
 Never reject a candidate solely based on an AI-generated score.
 
 Important: AI scores are estimates, not objective measures of a candidate's ability. Human review is essential.
+
+
+
+## Demo
+
+The application allows users to upload resumes,
+extract candidate information, and calculate
+job matching scores.
+
+## Responsible AI
+
+The matching score is an estimate and should
+not be used as the only basis for hiring decisions.
+Human review is required.
