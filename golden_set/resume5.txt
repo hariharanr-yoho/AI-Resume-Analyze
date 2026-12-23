@@ -1,0 +1,5 @@
+Vijay – Software Developer
+
+Skills: C, C++, Data Structures, Algorithms, OOP.
+
+Experience: Developed programming projects using C and C++.

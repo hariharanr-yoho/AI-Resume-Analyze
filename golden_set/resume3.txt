@@ -1,0 +1,5 @@
+Priya – Frontend Developer
+
+Skills: HTML, CSS, JavaScript, Bootstrap, React.
+
+Experience: Created responsive websites using HTML, CSS and JavaScript.

@@ -1,0 +1,5 @@
+Arun Kumar – Java Developer
+
+Skills: Java, Spring Boot, MySQL, Hibernate, Git.
+
+Experience: Developed backend applications using Java and Spring Boot. Worked with MySQL databases.

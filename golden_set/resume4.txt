@@ -1,0 +1,5 @@
+Karthik – Python Developer
+
+Skills: Python, Django, PostgreSQL, REST API, Git.
+
+Experience: Developed web applications using Django and PostgreSQL.

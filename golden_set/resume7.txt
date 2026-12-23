@@ -1,0 +1,5 @@
+Naveen – Cloud Engineer
+
+Skills: AWS, Docker, Kubernetes, Linux, CI/CD.
+
+Experience: Worked with cloud deployment and containerization technologies.

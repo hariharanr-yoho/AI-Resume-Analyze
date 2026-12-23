@@ -1,0 +1,5 @@
+Divya – React Developer
+
+Skills: React, JavaScript, Node.js, HTML, CSS.
+
+Experience: Built frontend applications using React and JavaScript.

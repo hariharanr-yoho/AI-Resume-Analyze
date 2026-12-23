@@ -1,0 +1,20 @@
+Rahul Kumar – Python Developer
+Summary
+
+Python developer with 2 years of experience building backend applications.
+
+Technical Skills
+Python
+FastAPI
+Django
+SQL
+MySQL
+Git
+REST API
+Experience
+
+Developed REST APIs using Python and FastAPI. Worked with MySQL databases and SQL queries. Used Git for version control.
+
+Education
+
+Bachelor of Computer Science.
